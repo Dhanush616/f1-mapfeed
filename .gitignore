@@ -1,14 +1,37 @@
 
+# Python environments
 venv/
+.venv/
 
+# Python cache and tooling
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated data and media
+computed_data/
+.fastf1-cache/
 output_animation.mp4
-.fastf1-cache
 still_frame.png
 
-.mypy_cache/
-__pycache__/
+# Frontend dependencies and build output
+node_modules/
+.next/
+dist/
+build/
 
-computed_data/
+# Local environment/config files
+.env
+.env.*
+*.log
 
+# Editor and OS files
 .DS_Store
 .idea
+.vscode/
